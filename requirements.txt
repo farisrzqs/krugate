@@ -1,0 +1,5 @@
+# KruGate is intentionally dependency-free (Python 3.12 standard library only).
+# This file exists so `submission.yaml` has a requirements file to point at.
+# Do NOT add dependencies here without updating the build-size budget in README.md:
+# every dependency must survive a 30-minute debian:bookworm build and a
+# 2 GiB compressed /opt/harness cap, and must be vendored, not downloaded at serve time.

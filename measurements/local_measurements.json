@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "seed": 20261211,
+  "model_calls": 0,
+  "note": "checker measurements on seeded defects; NOT dev-set scores",
+  "unit_ledger": {
+    "defects": 60,
+    "detected": 60,
+    "clean": 60,
+    "false_alarms": 0
+  },
+  "contract": {
+    "defects": 60,
+    "detected": 60,
+    "clean": 60,
+    "false_alarms": 0
+  },
+  "conflict_scan": {
+    "planted": 40,
+    "detected": 40,
+    "clean_folders": 40,
+    "false_alarm_folders": 0
+  },
+  "digest_overhead": {
+    "median_digest_to_raw_char_ratio": 1.07,
+    "median_build_ms": 1.15,
+    "folders": 40
+  },
+  "bm25_lookup": {
+    "queries": 3,
+    "top1_governing_clause": 3
+  },
+  "arbiter_oscillation": {
+    "scenarios": 50,
+    "best_retained": 50,
+    "round_cap_respected": 50
+  }
+}

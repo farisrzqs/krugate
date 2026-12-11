@@ -1,0 +1,12 @@
+# KruGate — submission manifest for Kaggle "Agent Harness on PLE"
+# Model placeholder until Pareto decision (WRITEUP-DRAFT.md §4);
+# google-cloud/gemini-4-hydrogen verified in `kit models` list 9 Dec 2026.
+# NOTE: no `license:` key — kit spec rejects unknown keys (found 9 Dec 2026);
+# license lives in the LICENSE file. Install/serve follow the minimal sample:
+# KruGate is stdlib-only, requirements.txt is an empty marker.
+name: krugate
+model_api: google-cloud/gemini-4-hydrogen
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
